@@ -1,0 +1,10 @@
+venv/
+.venv/
+.vscode/
+__pycache__/
+.env
+videos/
+output/
+runs/
+*.pt
+*.mp4
